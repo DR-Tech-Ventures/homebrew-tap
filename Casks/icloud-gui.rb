@@ -1,6 +1,6 @@
 cask "icloud-gui" do
-  version "1.4.1"
-  sha256 "e2b7c65d2fe12e471d66ac0a1b4b7e1dc7d7674e22e44531c9e4dc04ba7b0c20"
+  version "1.5"
+  sha256 "8c64a1067f551043c58aa6db4208e047a817be2bec5a4085620c6dd1183d1bd5"
 
   url "https://github.com/DR-Tech-Ventures/icloud-gui/releases/download/v#{version}/iCloud-GUI.dmg"
   name "iCloud GUI"
