@@ -1,6 +1,6 @@
 cask "icloud-gui" do
-  version "1.7"
-  sha256 "d97cc75b10613601c16e935e1d644ca9b93be601dfa6f3a0d984cf6da45b423a"
+  version "1.7.1"
+  sha256 "d521430354b44d45d33dfd8008a5251e7ca4ffa5acd196ab7f7fd599ffd8f387"
 
   # A byte-identical copy of iCloud-GUI.dmg (same sha256), uploaded by ship.sh. GitHub
   # counts downloads per file, so this file's count is Homebrew installs. Releases before
