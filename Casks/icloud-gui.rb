@@ -2,7 +2,10 @@ cask "icloud-gui" do
   version "1.7"
   sha256 "d97cc75b10613601c16e935e1d644ca9b93be601dfa6f3a0d984cf6da45b423a"
 
-  url "https://github.com/DR-Tech-Ventures/icloud-gui/releases/download/v#{version}/iCloud-GUI.dmg"
+  # A byte-identical copy of iCloud-GUI.dmg (same sha256), uploaded by ship.sh. GitHub
+  # counts downloads per file, so this file's count is Homebrew installs. Releases before
+  # 1.7 have no copy, which only matters for `brew install` of an old version.
+  url "https://github.com/DR-Tech-Ventures/icloud-gui/releases/download/v#{version}/iCloud-GUI-brew.dmg"
   name "iCloud GUI"
   desc "Downloads iCloud Photos originals to a local folder or NAS"
   homepage "https://github.com/DR-Tech-Ventures/icloud-gui"
